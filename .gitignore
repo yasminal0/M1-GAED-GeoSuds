@@ -1,0 +1,6 @@
+*.csv
+*.csv
+.venv/
+*.zip
+!Seance-06/src/csv/*.csv
+!Seance-02/src/csv/*.csv
